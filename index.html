@@ -4,75 +4,62 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kavidu Maths Academy | Grade 6-11 Mathematics</title>
-    <meta name="description" content="Welcome to Kavidu Maths Academy. Premium Grade 6 to 11 (O/L) Mathematics tuition classes conducted by Kavidu Sir. Join us to score an 'A' grade.">
-    <meta name="keywords" content="Kavidu Maths Academy, Kavidu Sir, Maths Class Sri Lanka, Grade 6-11 Maths, O/L Mathematics">
     
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         }
         
+        /* 🍏 Apple Concept - Glowing Animated Liquid Background 🍏 */
         body {
-            color: #1e293b; /* ඩාර්ක් අකුරු සුදු බැක්ග්‍රවුන්ඩ් එකට ලස්සන නිසා */
+            color: #1e293b;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
             align-items: center;
             overflow-x: hidden;
-            position: relative;
-            background-color: #f8fafc;
+            background: linear-gradient(-45deg, #c7d2fe, #fbcfe8, #fef08a, #a7f3d0);
+            background-size: 400% 400%;
+            animation: appleLiquidAnimation 10s ease infinite;
         }
 
-        /* 📸 ඉන්ටර්නෙට් එකෙන් ලෝඩ් වෙන සුදු පාටට හුරු Liquid Glass බැක්ග්‍රවුන්ඩ් එක 📸 */
-        body::before {
-            content: "";
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            /* Premium White/Light Liquid Abstract Image */
-            background-image: url('https://images.unsplash.com/photo-1579546929518-9e396f3cc809?q=80&w=1470&auto=format&fit=crop'); 
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            filter: blur(5px) brightness(1.05); /* ලස්සනට බ්ලර් කරලා බ්‍රයිට් කලා */
-            z-index: -1;
-            transform: scale(1.1);
+        @keyframes appleLiquidAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
         }
 
-        /* 👑 Premium Dark Glass Header (සුදු බැක්ග්‍රවුන්ඩ් එකට මැච් වෙන්න) 👑 */
+        /* 👑 Ultra-Clear Premium Glass Header 👑 */
         header {
             width: 90%;
             max-width: 1200px;
-            background: rgba(15, 23, 42, 0.08); /* ලස්සන Soft Dark ටින්ට් එකක් */
-            backdrop-filter: blur(25px);
-            -webkit-backdrop-filter: blur(25px);
-            border: 1px solid rgba(255, 255, 255, 0.4);
-            padding: 12px 35px;
+            background: rgba(255, 255, 255, 0.45); 
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            padding: 14px 35px;
             border-radius: 100px;
             display: flex;
             justify-content: space-between;
             align-items: center;
             margin-top: 25px;
-            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
+            box-shadow: 0 10px 40px rgba(31, 38, 135, 0.06);
             z-index: 1000;
         }
 
         .logo h1 {
             font-size: 24px;
             font-weight: 800;
-            letter-spacing: 0.5px;
+            letter-spacing: -0.5px;
             white-space: nowrap;
             color: #0f172a;
         }
 
         .logo h1 span {
-            color: #ea580c; /* තද ඔරේන්ජ් පාට */
-            text-shadow: 0 0 15px rgba(234, 88, 12, 0.2);
+            color: #ea580c;
         }
 
         nav {
@@ -82,19 +69,19 @@
         }
 
         nav a {
-            color: #334155;
+            color: #475569;
             text-decoration: none;
             margin: 0 16px;
             font-weight: 600;
             font-size: 15px;
             display: inline-block;
-            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transition: all 0.3s ease;
             white-space: nowrap;
         }
         
         nav a:hover {
             color: #ea580c;
-            transform: translateY(-10px);
+            transform: translateY(-5px);
         }
         
         .btn-nav {
@@ -103,14 +90,11 @@
             padding: 10px 25px;
             border-radius: 50px;
             font-weight: bold;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
         }
         
         .btn-nav:hover {
             background: #ea580c;
-            color: white !important;
-            box-shadow: 0 8px 25px rgba(234, 88, 12, 0.4);
-            transform: translateY(-10px);
+            transform: translateY(-5px);
         }
         
         /* 💎 Glass Content Container 💎 */
@@ -124,17 +108,16 @@
             padding: 60px 0;
         }
 
-        /* Hero Text Container - සිරාවටම Premium Glass ලුක් එකක් දුන්නා */
         .hero-text {
             width: 100%;
             text-align: center;
-            background: rgba(255, 255, 255, 0.25);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.6);
+            background: rgba(255, 255, 255, 0.28); 
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
             padding: 60px 40px;
             border-radius: 40px;
-            box-shadow: 0 20px 50px rgba(31, 38, 135, 0.05);
+            box-shadow: 0 35px 70px rgba(0, 0, 0, 0.05);
         }
 
         .badge {
@@ -150,9 +133,8 @@
             letter-spacing: 0.5px;
         }
 
-        /* 👑 උඹ කියපු විදිහට අකුරු ලොකු කරලා පට්ටම ලස්සන කරපු කොටස 👑 */
         .hero-text h2 {
-            font-size: 64px; /* 52px ඉඳන් 64px වෙනකන් ලොකු කරා */
+            font-size: 56px;
             line-height: 1.15;
             margin-bottom: 25px;
             font-weight: 900;
@@ -167,25 +149,21 @@
         }
 
         .hero-text p {
-            font-size: 20px; /* පන්ති විස්තර අකුරුත් ලොකු කරා මචං */
-            color: #475569;
+            font-size: 20px;
+            color: #334155;
             margin-bottom: 45px;
             line-height: 1.8;
-            max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
             font-weight: 500;
         }
 
         .btn-main {
-            background: linear-gradient(45deg, #0f172a, #1e293b);
+            background: #0f172a;
             color: white;
-            padding: 18px 45px;
+            padding: 16px 40px;
             font-size: 16px;
             font-weight: bold;
             text-decoration: none;
             border-radius: 35px;
-            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.2);
             transition: 0.3s;
             display: inline-block;
         }
@@ -196,7 +174,6 @@
             box-shadow: 0 10px 25px rgba(234, 88, 12, 0.3);
         }
 
-        /* Responsive Mobile Layout */
         @media (max-width: 992px) {
             header {
                 flex-direction: column;
@@ -212,11 +189,8 @@
             nav a {
                 margin: 5px 10px;
             }
-            nav a:hover, .btn-nav:hover {
-                transform: translateY(0);
-            }
             .hero-text h2 {
-                font-size: 42px;
+                font-size: 38px;
             }
             .hero-text p {
                 font-size: 17px;
@@ -241,7 +215,7 @@
         <div class="hero-text">
             <span class="badge">Grade 6 - 11 Mathematics</span>
             <h2>Master Mathematics With <span>Kavidu Sir</span></h2>
-            <p>ගණිතය අමාරුයි කියන එක මිථ්‍යාවක් පමණයි! සරලම ක්‍රමවේද සහ විශේෂ කෙටි ක්‍රම මඟින් 6 වසරේ සිට සාමාන්‍ය පෙළ (O/L) දක්වා ගණිතයට ස්ථිර 'A' සාමාර්ථයක් කරා යන අපේක්ෂකයින්ගේ පාරාදීසය.</p>
+            <p>ගණිතය අමාරුයි කියන එක මිත්‍යාවක් පමණයි! සරලම ක්‍රමවේද සහ විශේෂ කෙටි ක්‍රම මඟින් 6 වසරේ සිට සාමාන්‍ය පෙළ (O/L) දක්වා ගණිතයට ස්ථීර 'A' සාමාර්ථයක් කරා යන අපේක්ෂකයින්ගේ පාරාදීසය.</p>
             <a href="classes.html" class="btn-main">Find Your Class</a>
         </div>
     </div>
