@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Online Class | Kavidu Maths Academy</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        
+        /* 🍏 Apple Concept - Glowing Animated Liquid Background 🍏 */
+        body {
+            color: #1e293b;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            /* පාටවල් තවත් දීප්තිමත් සහ සජීවී කලා */
+            background: linear-gradient(-45deg, #c7d2fe, #fbcfe8, #fef08a, #a7f3d0);
+            background-size: 400% 400%;
+            animation: appleLiquidAnimation 10s ease infinite;
+        }
+
+        @keyframes appleLiquidAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* 👑 Ultra-Clear Premium Glass Header 👑 */
+        header {
+            width: 90%;
+            max-width: 1200px;
+            background: rgba(255, 255, 255, 0.45); 
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            padding: 14px 35px;
+            border-radius: 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 25px;
+            box-shadow: 0 10px 40px rgba(31, 38, 135, 0.06);
+            z-index: 1000;
+        }
+
+        .logo h1 {
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            white-space: nowrap;
+            color: #0f172a;
+        }
+
+        .logo h1 span {
+            color: #ea580c;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        nav a {
+            color: #475569;
+            text-decoration: none;
+            margin: 0 16px;
+            font-weight: 600;
+            font-size: 15px;
+            display: inline-block;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        nav a.active {
+            color: #ea580c;
+        }
+        
+        nav a:hover {
+            color: #ea580c;
+            transform: translateY(-5px);
+        }
+        
+        .btn-nav {
+            background: #0f172a;
+            color: #ffffff !important;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .btn-nav:hover {
+            background: #ea580c;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(234, 88, 12, 0.3);
+        }
+        
+        /* 💎 Super Glass Content Layout 💎 */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            flex: 1;
+            padding: 50px 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* High-Gloss Apple Styled Box */
+        .about-box {
+            background: rgba(255, 255, 255, 0.28); /* වීදුරු ගතිය වැඩි කලා */
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 1px solid rgba(255, 255, 255, 0.7); /* සුදු බෝඩර් එක පැහැදිලි කලා */
+            padding: 60px 45px;
+            border-radius: 45px;
+            box-shadow: 0 35px 70px rgba(0, 0, 0, 0.05), inset 0 0 20px rgba(255, 255, 255, 0.2);
+            text-align: center;
+        }
+
+        .about-box h2 {
+            font-size: 46px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 25px;
+            letter-spacing: -1px;
+        }
+
+        .about-box h2 span {
+            background: linear-gradient(45deg, #ea580c, #ff781f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .about-box p {
+            font-size: 20px; /* උඹ කියපු විදිහට අකුරු ලොකු කලා */
+            line-height: 1.8;
+            color: #1e293b;
+            max-width: 900px;
+            margin: 0 auto 50px auto;
+            font-weight: 500;
+        }
+
+        /* 🌟 Features Grid 🌟 */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Ultra Liquid Glass Cards */
+        .feature-card {
+            background: rgba(255, 255, 255, 0.45); /* කාඩ් වල වීදුරු ලුක් එක වැඩි කලා */
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            padding: 35px 30px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.02);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            text-align: left;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            background: rgba(255, 255, 255, 0.7);
+            border-color: rgba(234, 88, 12, 0.4);
+            box-shadow: 0 25px 50px rgba(234, 88, 12, 0.1);
+        }
+
+        .feature-card .icon {
+            font-size: 40px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .feature-card h3 {
+            font-size: 22px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .feature-card p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #334155;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        /* Responsive Mobile Layout */
+        @media (max-width: 992px) {
+            header {
+                flex-direction: column;
+                border-radius: 30px;
+                padding: 20px;
+                gap: 15px;
+            }
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+            nav a {
+                margin: 5px 10px;
+            }
+            nav a:hover, .btn-nav:hover, .feature-card:hover {
+                transform: translateY(0) scale(1);
+            }
+            .about-box {
+                padding: 40px 20px;
+            }
+            .about-box h2 {
+                font-size: 32px;
+            }
+            .about-box p {
+                font-size: 17px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><h1>Kavidu<span> Maths</span></h1></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About Online Class</a>
+            <a href="classes.html">Classes</a>
+            <a href="tutes.html">Tutes & Papers</a>
+            <a href="contact.html" class="btn-nav">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="about-box">
+            <h2>Our <span>Online Learning</span> Experience</h2>
+            
+            <p>මුළු දිවයිනටම (Islandwide) එකම ජාලයකින් සම්බන්ධ වන ශ්‍රී ලංකාවේ විශිෂ්ටතම ඔන්ලයින් ගණිතය පංතිය! සජීවී දේශනවලින් පසුව ඇතිවන ගැටළු විසඳා ගැනීමට පන්ති මට්ටමින් ක්‍රියාත්මක වන සුවිශේෂී <b>WhatsApp සහ Telegram</b> අධ්‍යයන කණ්ඩායම් (Study Groups) හරහා 24/7 දරුවාට අවශ්‍ය උපරිම සහාය සහ මඟපෙන්වීම ඔන්ලයින් තාක්ෂණයෙන් සලසා ඇත.</p>
+            
+            <div class="features-grid">
+                
+                <div class="feature-card">
+                    <span class="icon">💻</span>
+                    <h3>Live & Recorded Classes</h3>
+                    <p>සෑම සතියකම පැවැත්වෙන සජීවී (Live) පංති මෙන්ම, යම් හෙයකින් පංතියක් මඟ හැරුණහොත් නැරඹීමට උසස් තත්වයේ Recorded වීඩියෝ ලබාදේ.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="icon">📚</span>
+                    <h3>Premium Tute Delivery</h3>
+                    <p>පංතියට අදාළ සියලුම සරල ක්‍රමවේද ඇතුළත් නිබන්ධන (Tutes) සහ ප්‍රශ්න පත්‍ර කට්ටල නිවසටම කුරියර් මඟින් ආරක්ෂිතව ගෙන්වා ගත හැක.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="icon">🎯</span>
+                    <h3>Individual Attention</h3>
+                    <p>පන්ති අතරතුර ඇතිවන ගැටළු සහ නිබන්ධන වල ඇති අපැහැදිලි thak වෙන වෙනම සාකච්ඡා කර විසඳා ගැනීමට විශේෂ Telegram/WhatsApp සහාය.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
